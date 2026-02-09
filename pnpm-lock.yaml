@@ -12,13 +12,13 @@ importers:
         specifier: 4.4.2
         version: 4.4.2(@types/react-dom@19.2.3(@types/react@19.2.10))(@types/react@19.2.10)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(sass@1.97.3)
       '@astrojs/vercel':
-        specifier: ^9.0.4
+        specifier: 9.0.4
         version: 9.0.4(astro@5.17.1(@vercel/functions@2.2.13)(rollup@4.57.1)(sass@1.97.3)(typescript@5.9.3))(react@19.2.4)(rollup@4.57.1)
       '@react-three/drei':
-        specifier: ^10.7.7
+        specifier: 10.7.7
         version: 10.7.7(@react-three/fiber@9.5.0(@types/react@19.2.10)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(three@0.182.0))(@types/react@19.2.10)(@types/three@0.182.0)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(three@0.182.0)
       '@react-three/fiber':
-        specifier: ^9.5.0
+        specifier: 9.5.0
         version: 9.5.0(@types/react@19.2.10)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)(three@0.182.0)
       '@types/react':
         specifier: 19.2.10
@@ -30,7 +30,7 @@ importers:
         specifier: 5.17.1
         version: 5.17.1(@vercel/functions@2.2.13)(rollup@4.57.1)(sass@1.97.3)(typescript@5.9.3)
       motion:
-        specifier: ^12.31.0
+        specifier: 12.31.0
         version: 12.31.0(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       react:
         specifier: 19.2.4
@@ -42,14 +42,14 @@ importers:
         specifier: 3.4.0
         version: 3.4.0(@svta/cml-cta@1.0.1(@svta/cml-structured-field-values@1.0.1(@svta/cml-utils@1.0.1))(@svta/cml-utils@1.0.1))(@svta/cml-structured-field-values@1.0.1(@svta/cml-utils@1.0.1))(@svta/cml-utils@1.0.1)(@types/react-dom@19.2.3(@types/react@19.2.10))(@types/react@19.2.10)(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
       sass:
-        specifier: ^1.97.3
+        specifier: 1.97.3
         version: 1.97.3
       three:
-        specifier: ^0.182.0
+        specifier: 0.182.0
         version: 0.182.0
     devDependencies:
       '@types/three':
-        specifier: ^0.182.0
+        specifier: 0.182.0
         version: 0.182.0
 
 packages:
