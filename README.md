@@ -1,0 +1,2 @@
+## Demo - Landing interactivo
+Demostración de una página de destino con un reproductor de vídeo interactivo y animado (ReactPlayer) usando Framer Motion. También incluye un formulario animado con fondo 3D usando un modelo GLTF y ThreeJS.
