@@ -1,0 +1,8 @@
+---
+import ReactPlayerComp from "../../components/ReactPlayerComp";
+import MainLayout from "../../layouts/MainLayout.astro";
+import "../../styles/player.sass";
+---
+<MainLayout title="Video test" description="video player con control de playback" style="margin: 0; padding: 0;">
+    <ReactPlayerComp client:only="react" transition:persist/>
+</MainLayout>

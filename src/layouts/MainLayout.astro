@@ -1,0 +1,19 @@
+---
+import CommonHeader from "../components/CommonHeader.astro";
+
+export interface Props {
+    title:string;
+    description?:string | undefined;
+    style?:string | undefined;
+}
+
+const {title, description, style}:Props = Astro.props;
+---
+<html lang="es">
+    <style lang="sass"/>
+    <CommonHeader title={title} description={description}/>
+
+    <body style={style}>
+        <slot/>
+    </body>
+</html>

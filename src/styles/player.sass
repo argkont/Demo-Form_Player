@@ -1,0 +1,105 @@
+//Player STY 
+body
+    background: #000
+    .back
+        position: relative
+        z-index: 10
+        .btns
+            background: #fff
+            color: #000
+    .controls
+        position: absolute
+        overflow: hidden
+        bottom:0
+        width:100%
+        display: flex
+        gap: 2rem
+        align-items: center
+        z-index:10
+        padding-inline: 2rem
+        padding-bottom: 2rem
+        box-sizing: border-box
+        > div > time
+            color: #000
+            @media screen and (min-width: 1023px)
+                color: #000
+                filter: invert(100%)
+        
+        progress
+            flex: 1
+            width:100%
+            border: none
+            height: .4rem
+            border-radius: 5rem
+            background: transparent
+            accent-color: red
+            &::-webkit-progress-bar
+                background-color: transparent
+                border-radius: .2rem
+            &::-webkit-progress-value
+                background-color: #000
+                filter: invert(100%)
+                border-radius: .2rem
+
+        button
+            border: none
+            cursor: pointer
+            &.btn
+                border: .003rem solid #fff
+                width: 4rem
+                background: #000
+                color:#fff,
+                border-radius: 50%
+                padding: 1rem 1.2rem
+                aspect-ratio: 1/1
+                box-sizing: border-box
+                transition-property: all
+                transition-duration: .5s
+                &:hover
+                    background: #0000007a
+            svg
+                width:100%
+                height: auto
+    .videoContainer
+        width: 100% !important
+        height: 100dvh !important
+        position: fixed
+        top:0
+        left:0
+        z-index: 1
+        aspect-ratio: 16/9
+        .player
+            position: relative
+            top: 0
+            width: 100% !important
+            height: 100dvh !important
+            @media screen and ( max-width: 1023px )
+                width: 400% !important
+                left: -180%            
+    #modalQuizz
+        display: flex
+        .overlay
+            position: fixed
+            left:0
+            top:0
+            z-index: 9
+            width:100%
+            height: 100vh
+            background: #00000056
+            display: flex
+            align-items: center
+            justify-content: center
+            .card
+                background: #fff
+                border-radius: 1rem
+                padding: 2rem
+                border: 1px solid #eeeeee
+                display: flex
+                flex-direction: column
+                gap: 2rem
+                max-width: 20rem
+                header 
+                    nav
+                        padding-block: 1rem
+                        display: flex
+                        gap: 2rem

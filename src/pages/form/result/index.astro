@@ -1,0 +1,45 @@
+---
+import MainLayout from "../../../layouts/MainLayout.astro";
+
+---
+<MainLayout title="Form Result - test">
+    <div class="container" style="flex-direction:column">
+        <h1>Gracias</h1>
+        
+        <div id="resume" style="display: none; text-align:center; text-transform: capitalize;">
+            <div id="names"></div>
+            <div id="country"></div>
+            <div id="info"></div>
+        </div>
+
+        <div class="">
+            <a href="/" class="btns">ir al inicio</a>
+            <a href="/video" class="btns">ir al video</a>
+        </div>
+    </div>
+</MainLayout>
+
+<script is:inline>
+    document.addEventListener('astro:page-load', () => {
+        const storageUno = sessionStorage.getItem('stepUno');
+        const storageDos = sessionStorage.getItem('stepDos');
+        const storageTres = sessionStorage.getItem('stepTres');
+
+        if(storageUno && storageDos && storageTres){
+            const resume = document.getElementById('resume');
+            resume?.style?.display = 'block';
+
+            const parseUno = JSON.parse(storageUno);
+            const parseDos = JSON.parse(storageDos);
+            const parseTres = JSON.parse(storageTres);
+            
+            const names = document.getElementById('names');
+            const country = document.getElementById('country');
+            const info = document.getElementById('info');
+
+            names.innerText = `${parseUno.nombre} ${parseUno.apellido}`;
+            country.innerText = `${parseDos.comuna} ${parseDos.region}`;
+            info.innerText = `${parseTres.pais} ${parseTres.rut}`;
+        }
+    })
+</script>

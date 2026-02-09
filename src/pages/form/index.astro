@@ -1,0 +1,19 @@
+---
+export const prerender = false;
+
+import MainLayout from "../../layouts/MainLayout.astro";
+import FormSteps from "../../components/FormSteps";
+import ReactFiber from "../../components/three/FiberThree";
+import { Suspense } from "react";
+const searchParams = Astro.url.search;
+---
+<MainLayout title="Form step by step" description="Formulario para recopilar quizz">
+    <Suspense fallback={`cargando modelo...`}>
+        <FormSteps client:only="react" query={searchParams} transition:persist/>
+        <ReactFiber transition:persist client:only="react">
+            <div class="controlModel">
+                Mover entorno
+            </div>
+        </ReactFiber>
+    </Suspense>
+</MainLayout>
